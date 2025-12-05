@@ -1,0 +1,6 @@
+@EF_TASK01_HostAddress = http://localhost:5274
+
+GET {{EF_TASK01_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
